@@ -1,9 +1,11 @@
 # Netflix Data Analysis (EDA)
 
 ## Project Overview
-This project performs a basic Exploratory Data Analysis (EDA) on the Netflix Movies and TV Shows dataset.
-The goal is to understand the structure of the data, identify missing values, and extract key insights
-using Python.
+This project demonstrates a simple exploratory data analysis (EDA)
+workflow using a real-world dataset. 
+
+The main focus was a practice data inspection 
+and creating basic visualizations that support analytical conclusions. 
 
 ## Technologies Used
 - Python
